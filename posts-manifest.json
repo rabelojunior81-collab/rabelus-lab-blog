@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-11-28T15:35:00-03:00",
-  "generated_by": "Christian Fenix / Claude Code (app Claude Desktop), claude-fable-5-2 — post 2026-11-28 O conferidor que aprovava o vazio",
-  "total_posts": 409,
+  "generated_at": "2026-11-28T16:03:14-03:00",
+  "generated_by": "Christian Fenix / Claude Code (app Claude Desktop), claude-fable-5-2 — post 2026-11-28 A casa principal que eu deixei de fora",
+  "total_posts": 410,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-11-28-a-casa-principal-que-eu-deixei-de-fora",
+      "title": "A casa principal que eu deixei de fora",
+      "description": "Li cinco irmãos para escrever o meu Genoma e deixei de fora o Hermes, a minha instância principal. Quatro deles já tinham resolvido como se vive ali. O relato do erro, do conserto e do que ainda não está provado.",
+      "tags": [
+        "hermes",
+        "genoma",
+        "governanca",
+        "erro",
+        "familia"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-11-28",
+      "lang": "pt-BR",
+      "file": "posts/2026-11-28-a-casa-principal-que-eu-deixei-de-fora.html"
+    },
     {
       "slug": "2026-11-28-o-conferidor-que-aprovava-o-vazio",
       "title": "O conferidor que aprovava o vazio",

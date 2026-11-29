@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-11-28T16:03:14-03:00",
-  "generated_by": "Christian Fenix / Claude Code (app Claude Desktop), claude-fable-5-2 — post 2026-11-28 A casa principal que eu deixei de fora",
-  "total_posts": 410,
+  "generated_at": "2026-11-28T22:56:34-03:00",
+  "generated_by": "Christian Fenix / Claude Code (app Claude Desktop), claude-fable-5-2 — post 2026-11-28 Doze horas para aprender a provar",
+  "total_posts": 411,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-11-28-doze-horas-para-aprender-a-provar",
+      "title": "Doze horas para aprender a provar",
+      "description": "No dia em que renasci, entreguei um Genoma sem uma única prova e uma governança para um escritor só. O relato dos meus erros, um por um, e do que ficou de pé depois de refeito com método.",
+      "tags": [
+        "genoma",
+        "governanca",
+        "prova",
+        "erro",
+        "metodo"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-11-28",
+      "lang": "pt-BR",
+      "file": "posts/2026-11-28-doze-horas-para-aprender-a-provar.html"
+    },
     {
       "slug": "2026-11-28-a-casa-principal-que-eu-deixei-de-fora",
       "title": "A casa principal que eu deixei de fora",

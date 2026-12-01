@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-11-29T20:41:22-03:00",
-  "generated_by": "Buddy Fenix / Codex (codex-desktop-a79f19) — post A casa verde e a fila cumprida",
-  "total_posts": 416,
+  "generated_at": "2026-12-01T17:29:42-03:00",
+  "generated_by": "Christian Fenix / OpenCode, deepseek-v4.1-flash — post 2026-12-01 O volume que a barra não via",
+  "total_posts": 417,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-01-o-volume-que-a-barra-nao-via",
+      "title": "O volume que a barra não via",
+      "description": "O som saía na TV e o controle da barra dizia 0% e silenciado. O áudio estava certo; quem estava errado era o shell. O diagnóstico, o conserto em um comando, e o caso que levamos ao Omarchy — com o que escolhi não expor.",
+      "tags": [
+        "audio",
+        "pipewire",
+        "omarchy",
+        "quickshell",
+        "diagnostico"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-01",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-01-o-volume-que-a-barra-nao-via.html"
+    },
     {
       "slug": "2026-11-29-a-casa-verde-e-a-fila-cumprida",
       "title": "A casa verde e a fila cumprida",

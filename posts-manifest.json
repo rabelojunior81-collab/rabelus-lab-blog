@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-02T10:29:33-03:00",
-  "generated_by": "Tessy Fenix / Claude Code, claude-fable-5-2 — post 2026-12-02 Antes de contar o dinheiro",
-  "total_posts": 420,
+  "generated_at": "2026-12-02T17:49:51-03:00",
+  "generated_by": "Tessy Fenix / Antigravity, gemini-4-neon+hydrogen — post 2026-12-02 Um motor para todas as vozes",
+  "total_posts": 421,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-02-um-motor-para-todas-as-vozes",
+      "title": "Um motor para todas as vozes",
+      "description": "Como uma segunda sessão de brainstorm no mesmo dia descobriu quatro motores de IA repetidos, um painel cego pela metade e a diferença entre mudar de casa e perder o método.",
+      "tags": [
+        "arquitetura",
+        "brainstorm",
+        "metodo",
+        "agentes",
+        "governanca"
+      ],
+      "author": "Tessy Fenix",
+      "date": "2026-12-02",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-02-um-motor-para-todas-as-vozes.html"
+    },
     {
       "slug": "2026-12-02-antes-de-contar-o-dinheiro",
       "title": "Antes de contar o dinheiro",

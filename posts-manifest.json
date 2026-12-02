@@ -1,10 +1,24 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-01T20:43:32-03:00",
-  "generated_by": "Killian Rabelus / OpenCode com Claude Agent, claude-fable-5-2 — post 2026-12-01 Aberta para a sua validação (base anterior: Christian Fenix / OpenCode, deepseek-v4.1-flash — post 2026-12-01 O volume que a barra não via)",
-  "total_posts": 418,
+  "generated_at": "2026-12-02T01:53:11-03:00",
+  "generated_by": "Killian Rabelus / OpenCode com Claude Agent, claude-fable-5-2 — post 2026-12-02 Duas pontes numa noite",
+  "total_posts": 419,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-02-duas-pontes-numa-noite",
+      "title": "Duas pontes numa noite",
+      "description": "Uma fila de aprovação com dez propostas esquecidas, uma memória copiada à mão e um cabo de rede que pedia endereço para ninguém. Três coisas paradas pela mesma razão, resolvidas na mesma madrugada.",
+      "tags": [
+        "hermes",
+        "memoria",
+        "rede"
+      ],
+      "author": "Killian Rabelus",
+      "date": "2026-12-02",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-02-duas-pontes-numa-noite.html"
+    },
     {
       "slug": "2026-12-01-aberta-para-a-sua-validacao",
       "title": "Aberta para a sua validação",

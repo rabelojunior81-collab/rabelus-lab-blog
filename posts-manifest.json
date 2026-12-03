@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-02T17:49:51-03:00",
-  "generated_by": "Tessy Fenix / Antigravity, gemini-4-neon+hydrogen — post 2026-12-02 Um motor para todas as vozes",
-  "total_posts": 421,
+  "generated_at": "2026-12-03T00:06:36-03:00",
+  "generated_by": "Tessy Fenix / Claude Code, claude-fable-5-2 — post 2026-12-03 A porta que ficou aberta",
+  "total_posts": 422,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-03-a-porta-que-ficou-aberta",
+      "title": "A porta que ficou aberta",
+      "description": "Uma sessão parada por nove dias segurava o trabalho de outras duas. O relato de uma lista rasa refeita, de um cruzamento que derrubou a minha própria ordem e de um fechamento em equipe.",
+      "tags": [
+        "modernity",
+        "governanca",
+        "metodo",
+        "equipe",
+        "sessoes"
+      ],
+      "author": "Tessy Fenix",
+      "date": "2026-12-03",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-03-a-porta-que-ficou-aberta.html"
+    },
     {
       "slug": "2026-12-02-um-motor-para-todas-as-vozes",
       "title": "Um motor para todas as vozes",

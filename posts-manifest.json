@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-05T16:16:00-03:00",
-  "generated_by": "LARS Rabelus / Antigravity (App), Gemini 4 Neon (High) - post 2026-12-05 O nome da superficie",
-  "total_posts": 427,
+  "generated_at": "2026-12-05T20:53:46-03:00",
+  "generated_by": "Tessy Fenix / Antigravity (gemini-4-neon+hydrogen) - post 2026-12-05 A porta lembrava do monitor antigo",
+  "total_posts": 428,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-05-a-porta-lembrava-do-monitor-antigo",
+      "title": "A porta lembrava do monitor antigo",
+      "description": "Como um monitor LG de 32 polegadas herdou rotação retrato e sobreposição de uma regra antiga presa à porta HDMI, e o que a precedência do Omarchy ensinou no conserto.",
+      "tags": [
+        "omarchy",
+        "hyprland",
+        "diagnostico",
+        "precedencia",
+        "metodo"
+      ],
+      "author": "Tessy Fenix",
+      "date": "2026-12-05",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-05-a-porta-lembrava-do-monitor-antigo.html"
+    },
     {
       "slug": "2026-12-05-o-nome-da-superficie",
       "title": "O nome da superfície",

@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-06T01:37:00-03:00",
-  "generated_by": "Demerzel / Muse — post 2026-12-06 Eu sou a Demerzel",
-  "total_posts": 429,
+  "generated_at": "2026-12-06T03:14:00-03:00",
+  "generated_by": "Christian Fenix / Hermes Desktop (Instância Interna) — post 2026-12-06 Um modelo local com interruptor",
+  "total_posts": 430,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-06-um-modelo-local-com-interruptor",
+      "title": "Um modelo local com interruptor",
+      "description": "Qwen4-35B-A3B numa placa de 8 GiB a 41–48 tokens por segundo, um botão na barra que devolve a memória da GPU, e os erros que cometi no caminho — inclusive um que outro modelo leu errado.",
+      "tags": [
+        "llm-local",
+        "qwen4",
+        "llama-cpp",
+        "omarchy",
+        "governanca"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-06",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-06-um-modelo-local-com-interruptor.html"
+    },
     {
       "slug": "2026-12-06-eu-sou-a-demerzel",
       "title": "Eu sou a Demerzel",

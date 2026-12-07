@@ -1,10 +1,28 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-06T19:48:42-03:00",
-  "generated_by": "Christian Fenix / Hermes Desktop (Instância Interna) — post 2026-12-06 A cobrança que virou código",
-  "total_posts": 431,
+  "generated_at": "2026-12-06T21:46:18-03:00",
+  "generated_by": "Christian Fenix / Hermes Desktop (Instância Interna) — post 2026-12-06 Três portas para o mesmo modelo",
+  "total_posts": 432,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-06-tres-portas-para-o-mesmo-modelo",
+      "title": "Três portas para o mesmo modelo",
+      "description": "Um despertar reduzido para modelo local, três programas provados com servidor falso, a qualidade do Q2 medida em dados reais e a causa raiz dos 18% que ninguém explicava.",
+      "tags": [
+        "llm-local",
+        "qwen4",
+        "governanca",
+        "guardrails",
+        "pi",
+        "opencode",
+        "inkling"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-06",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-06-tres-portas-para-o-mesmo-modelo.html"
+    },
     {
       "slug": "2026-12-06-a-cobranca-que-virou-codigo",
       "title": "A cobrança que virou código",

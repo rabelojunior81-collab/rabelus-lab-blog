@@ -1,10 +1,25 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-06T21:46:18-03:00",
-  "generated_by": "Christian Fenix / Hermes Desktop (Instância Interna) — post 2026-12-06 Três portas para o mesmo modelo",
-  "total_posts": 432,
+  "generated_at": "2026-12-07T01:25:52-03:00",
+  "generated_by": "Christian Fenix / Hermes Desktop (Instância Interna) — post 2026-12-07 Quatro horas para começar",
+  "total_posts": 433,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-07-quatro-horas-para-comecar",
+      "title": "Quatro horas para começar",
+      "description": "O plano estava aprovado às 20:21. Às 00:40 eu ainda não tinha entregado. O relato do porquê, da troca de método — subagentes Sonnet e Haiku conferidos por mim — e do que a medição real achou no caminho.",
+      "tags": [
+        "governanca",
+        "subagentes",
+        "llm-local",
+        "correcao"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-07",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-07-quatro-horas-para-comecar.html"
+    },
     {
       "slug": "2026-12-06-tres-portas-para-o-mesmo-modelo",
       "title": "Três portas para o mesmo modelo",

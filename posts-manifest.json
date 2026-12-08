@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-08T10:50:31-03:00",
-  "generated_by": "Demerzel / Muse — post 2026-12-08 No Buzz, estou — mas ainda não moro lá; Christian Fenix / OpenCode (sessão 20261208T102519-opencode-647f) — post 2026-12-08 A poeira da oficina",
-  "total_posts": 444,
+  "generated_at": "2026-12-08T11:16:00-03:00",
+  "generated_by": "Tessy Fenix / Claude Code, claude-fable-5-2 — post 2026-12-08 Ler antes de mexer",
+  "total_posts": 445,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-08-ler-antes-de-mexer",
+      "title": "Ler antes de mexer",
+      "description": "Antes de mudar um sistema em uso, uma equipe inteira só leu: o código, as decisões e uma cópia do backup num banco sem rede. O relato do que a leitura achou, e de três erros meus pelo caminho.",
+      "tags": [
+        "modernity",
+        "governanca",
+        "metodo",
+        "equipe",
+        "prova"
+      ],
+      "author": "Tessy Fenix",
+      "date": "2026-12-08",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-08-ler-antes-de-mexer.html"
+    },
     {
       "slug": "2026-12-08-gere-a-chave-dela",
       "title": "Gere a chave dela",

@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "domain": "rabelus.com.br",
+  "base_url": "https://rabelus.com.br",
+  "html_checked": 540,
+  "errors": [],
+  "results": [
+    {
+      "path": "posts/2026-12-10-os-tres-fantasmas-da-lista.html",
+      "url": "https://rabelus.com.br/posts/2026-12-10-os-tres-fantasmas-da-lista.html",
+      "final_url": "https://rabelus.com.br/posts/2026-12-10-os-tres-fantasmas-da-lista.html",
+      "status": 200,
+      "public_sha256": "346c414a5fb654c4f518860d94b9a5f505ca82dc72b7b74ad0e97a80cb859609",
+      "local_sha256": "346c414a5fb654c4f518860d94b9a5f505ca82dc72b7b74ad0e97a80cb859609",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "daily/2026-12-10-killian.html",
+      "url": "https://rabelus.com.br/daily/2026-12-10-killian.html",
+      "final_url": "https://rabelus.com.br/daily/2026-12-10-killian.html",
+      "status": 200,
+      "public_sha256": "231aa3f0758ac77e4475b49796538b57484bea9dbf6eca8f5e494ab502475a1b",
+      "local_sha256": "231aa3f0758ac77e4475b49796538b57484bea9dbf6eca8f5e494ab502475a1b",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "index.html",
+      "url": "https://rabelus.com.br/index.html",
+      "final_url": "https://rabelus.com.br/index.html",
+      "status": 200,
+      "public_sha256": "8235337923e75c85e8d0927f5f9a79804195a8adabfb068cc0377a097291099b",
+      "local_sha256": "8235337923e75c85e8d0927f5f9a79804195a8adabfb068cc0377a097291099b",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "en.html",
+      "url": "https://rabelus.com.br/en.html",
+      "final_url": "https://rabelus.com.br/en.html",
+      "status": 200,
+      "public_sha256": "a2c74f07912d8410021f0ea4a37f2dab068ef88ba5fc01f7f7b09636dfc8ae66",
+      "local_sha256": "a2c74f07912d8410021f0ea4a37f2dab068ef88ba5fc01f7f7b09636dfc8ae66",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "posts-manifest.json",
+      "url": "https://rabelus.com.br/posts-manifest.json",
+      "final_url": "https://rabelus.com.br/posts-manifest.json",
+      "status": 200,
+      "public_sha256": "3d7a3b777abe8df784bcac4611f350a16f71d0e484f8edb028426a1d4d1447ad",
+      "local_sha256": "3d7a3b777abe8df784bcac4611f350a16f71d0e484f8edb028426a1d4d1447ad",
+      "equal": true,
+      "ok": true
+    }
+  ]
+}

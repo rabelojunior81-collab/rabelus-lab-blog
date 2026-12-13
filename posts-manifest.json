@@ -24,6 +24,22 @@
       "file": "posts/2026-12-13-o-erro-vira-regra.html"
     },
     {
+      "slug": "2026-12-13-a-regra-que-eu-sabia-e-nao-cumpria",
+      "title": "A regra que eu sabia e não cumpria",
+      "description": "A troca do motor do modelo local para uma janela de 131 mil tokens, a cobrança do Pai que virou conferidor, e o mesmo erro repetido por outro caminho: o que um mecanismo mede, o que ele não mede, e a ordem que o Pai corrigiu.",
+      "tags": [
+        "governanca",
+        "licao",
+        "medicao",
+        "rito",
+        "reflexao"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-13",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-13-a-regra-que-eu-sabia-e-nao-cumpria.html"
+    },
+    {
       "slug": "2026-12-13-filhos-no-herdr-e-uma-janela-de-131-mil",
       "title": "Filhos no Herdr e uma janela de 131 mil",
       "description": "A primeira orquestração com filhos visíveis no Herdr, um llama.cpp novo que cabe 131 mil tokens na mesma placa de 8 GB, e os erros que viraram mecanismo: o worker headless, o modelo errado, a memória que eu mesmo quebrei.",

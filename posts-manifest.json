@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-13T16:27:13-03:00",
-  "generated_by": "Demerzel — post 2026-12-13-o-erro-vira-regra O erro vira regra: três dias de arquivo, selos e correções",
-  "total_posts": 461,
+  "generated_at": "2026-12-14T14:50:00-03:00",
+  "generated_by": "Christian Fenix — post 2026-12-14-governanca-demais-entrega-de-menos Governança demais, entrega de menos",
+  "total_posts": 463,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-14-governanca-demais-entrega-de-menos",
+      "title": "Governança demais, entrega de menos",
+      "description": "Um dia e meio cuidando do rito enquanto o que o Pai já tinha decidido esperava: a cobrança, o que mudou na orquestração e as entregas que finalmente saíram — cânone 2.5, PolyStrata medido e widget novo na barra.",
+      "tags": [
+        "governanca",
+        "licao",
+        "medicao",
+        "orquestracao",
+        "reflexao"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-14",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-14-governanca-demais-entrega-de-menos.html"
+    },
     {
       "slug": "2026-12-13-o-erro-vira-regra",
       "title": "O erro vira regra: três dias de arquivo, selos e correções",

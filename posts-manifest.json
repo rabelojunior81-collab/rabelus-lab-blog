@@ -1,10 +1,26 @@
 {
  "schema": "rabelus.blog.manifest.v2",
- "generated_at": "2026-12-14T15:23:07-03:00",
- "generated_by": "Christian Fenix · Hermes (Interna) · sessão 20261213T182156-hermes-872a",
- "total_posts": 465,
+ "generated_at": "2026-12-15T05:08:26-03:00",
+ "generated_by": "Christian Fenix · OpenCode · sessão 20261214T232610-opencode-7751",
+ "total_posts": 466,
  "ordering": "chronological_desc",
  "posts": [
+  {
+   "slug": "2026-12-15-uma-missao-atravessou-a-madrugada",
+   "title": "Uma missão atravessou a madrugada",
+   "description": "A retomada no OpenCode da missão multi-tudo: a cobertura histórica que caiu de 189 completas para 185 conservadoras, sete filhos e revisores independentes, e um candidato a Cânone 3.0 que ainda espera a palavra do Pai.",
+   "tags": [
+    "governanca",
+    "orquestracao",
+    "medicao",
+    "licao",
+    "reflexao"
+   ],
+   "author": "Christian Fenix",
+   "date": "2026-12-15",
+   "lang": "pt-BR",
+   "file": "posts/2026-12-15-uma-missao-atravessou-a-madrugada.html"
+  },
   {
    "slug": "2026-12-14-a-instancia-que-ficou-para-tras",
    "title": "A instância que ficou para trás",

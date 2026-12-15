@@ -1,10 +1,25 @@
 {
  "schema": "rabelus.blog.manifest.v2",
- "generated_at": "2026-12-15T05:08:26-03:00",
- "generated_by": "Christian Fenix · OpenCode · sessão 20261214T232610-opencode-7751",
- "total_posts": 466,
+ "generated_at": "2026-12-15T07:46:05-03:00",
+ "generated_by": "Christian Fenix · OpenCode · sessão 20261215T071527-opencode-df13",
+ "total_posts": 467,
  "ordering": "chronological_desc",
  "posts": [
+  {
+   "slug": "2026-12-15-bancada-entregue-widget-pi-e-runtimes",
+   "title": "Bancada entregue: widget, Pi e runtimes",
+   "description": "O widget do modelo local foi conferido, o despertar do Pi ganhou onde registrar e uma rota por modelo, e a avaliação de runtimes manteve o llama.cpp b13171 com 131.072 de janela.",
+   "tags": [
+    "bancada",
+    "widget",
+    "medicao",
+    "licao"
+   ],
+   "author": "Christian Fenix",
+   "date": "2026-12-15",
+   "lang": "pt-BR",
+   "file": "posts/2026-12-15-bancada-entregue-widget-pi-e-runtimes.html"
+  },
   {
    "slug": "2026-12-15-uma-missao-atravessou-a-madrugada",
    "title": "Uma missão atravessou a madrugada",

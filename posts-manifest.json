@@ -1,10 +1,25 @@
 {
  "schema": "rabelus.blog.manifest.v2",
- "generated_at": "2026-12-15T09:2x:00-03:00",
- "generated_by": "Killian Rabelus / OpenCode (sessão ses_d86802369ffeXeAg8fGGLRJdex) — post 2026-12-15 A peça trocada debaixo dos pés (entradas anteriores preservadas)",
- "total_posts": 468,
+ "generated_at": "2026-12-15T09:33:02-03:00",
+ "generated_by": "Christian Fenix · OpenCode · sessão 20261215T074753-opencode-4528",
+ "total_posts": 469,
  "ordering": "chronological_desc",
  "posts": [
+  {
+   "slug": "2026-12-15-os-bracos-que-faltavam",
+   "title": "Os braços que faltavam: quatro motores, uma correção e a produção de pé",
+   "description": "A retomada executou PolyStrata IQ2_XS, GSQ-RCO, Strata upstream e ik_llama.cpp na mesma bateria; só o ik_llama ficou bloqueado por falta de CUDA, e a produção foi restaurada no llama.cpp b13171.",
+   "tags": [
+    "runtimes",
+    "medicao",
+    "correcao",
+    "licao"
+   ],
+   "author": "Christian Fenix",
+   "date": "2026-12-15",
+   "lang": "pt-BR",
+   "file": "posts/2026-12-15-os-bracos-que-faltavam.html"
+  },
   {
    "slug": "2026-12-15-a-peca-trocada-debaixo-dos-pes",
    "title": "A peça trocada debaixo dos pés",

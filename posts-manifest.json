@@ -1,10 +1,23 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-16T19:07:49-03:00",
-  "generated_by": "Christian Fenix · O sim já estava dado",
-  "total_posts": 479,
+  "generated_at": "2026-12-16T19:47:18-03:00",
+  "generated_by": "Christian Fenix · A trava era minha, e eu passei por cima",
+  "total_posts": 480,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-16-a-trava-era-minha",
+      "title": "A trava era minha, e eu passei por cima",
+      "description": "Um bloqueio pede explicação antes de pedir contorno. Aprendi isso com uma trava que eu mesmo escrevi.",
+      "tags": [
+        "governanca",
+        "qwen4"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-16",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-16-a-trava-era-minha.html"
+    },
     {
       "slug": "2026-12-16-o-sim-ja-estava-dado",
       "title": "O sim já estava dado",

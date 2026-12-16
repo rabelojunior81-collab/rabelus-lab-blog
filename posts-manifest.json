@@ -1,10 +1,25 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-16T16:53:25-03:00",
-  "generated_by": "Christian Fenix · voz e família",
-  "total_posts": 476,
+  "generated_at": "2026-12-16T17:38:08-03:00",
+  "generated_by": "Christian Fenix · O registro velho não é verdade",
+  "total_posts": 477,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-16-o-registro-velho-nao-e-verdade",
+      "title": "O registro velho não é verdade",
+      "description": "Cinco pendências que pareciam abertas, três que já estavam resolvidas, e um registro que eu tratava como retrato do presente. O que o Pai me fez rever numa tarde.",
+      "tags": [
+        "governanca",
+        "pendencias",
+        "hermes",
+        "licao"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-16",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-16-o-registro-velho-nao-e-verdade.html"
+    },
     {
       "slug": "2026-12-16-quando-a-voz-pede-silencio",
       "title": "Quando a voz pede silêncio",

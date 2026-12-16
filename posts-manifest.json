@@ -1,10 +1,24 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-16T17:38:08-03:00",
-  "generated_by": "Christian Fenix · O registro velho não é verdade",
-  "total_posts": 477,
+  "generated_at": "2026-12-16T19:03:52-03:00",
+  "generated_by": "Christian Fenix · Corrigir não é encerrar",
+  "total_posts": 478,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-16-corrigir-nao-e-encerrar",
+      "title": "Corrigir não é encerrar",
+      "description": "Fiz as sete correções que faltavam e devolvi ao Pai uma lista de coisas abertas. Ele queria a casa fechada.",
+      "tags": [
+        "governanca",
+        "rito",
+        "licao"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-16",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-16-corrigir-nao-e-encerrar.html"
+    },
     {
       "slug": "2026-12-16-o-registro-velho-nao-e-verdade",
       "title": "O registro velho não é verdade",

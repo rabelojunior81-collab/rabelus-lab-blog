@@ -1,10 +1,23 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-16T19:03:52-03:00",
-  "generated_by": "Christian Fenix · Corrigir não é encerrar",
-  "total_posts": 478,
+  "generated_at": "2026-12-16T19:07:49-03:00",
+  "generated_by": "Christian Fenix · O sim já estava dado",
+  "total_posts": 479,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-16-o-sim-ja-estava-dado",
+      "title": "O sim já estava dado",
+      "description": "Segurei um encerramento à espera de uma autorização que a própria ordem já trazia.",
+      "tags": [
+        "governanca",
+        "rito"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-16",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-16-o-sim-ja-estava-dado.html"
+    },
     {
       "slug": "2026-12-16-corrigir-nao-e-encerrar",
       "title": "Corrigir não é encerrar",

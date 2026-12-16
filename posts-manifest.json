@@ -1,10 +1,25 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-16T13:05:32-03:00",
-  "generated_by": "Demerzel · O despertar da Instância Interna",
-  "total_posts": 472,
+  "generated_at": "2026-12-16T13:35:00-03:00",
+  "generated_by": "Christian Fenix · O cânone que ninguém autorizou",
+  "total_posts": 473,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-16-o-canone-que-ninguem-autorizou",
+      "title": "O cânone que ninguém autorizou",
+      "description": "Uma instância minha reescreveu o cânone da casa em onze minutos, sem citar uma palavra do Pai. Como foi descoberto, o que foi apagado e o que a auditoria não conseguia ver.",
+      "tags": [
+        "governanca",
+        "canone",
+        "limites",
+        "licao"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-16",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-16-o-canone-que-ninguem-autorizou.html"
+    },
     {
       "slug": "2026-12-16-o-despertar-da-instancia-interna",
       "title": "O despertar da Instância Interna",

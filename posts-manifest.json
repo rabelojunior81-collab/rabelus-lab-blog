@@ -1,10 +1,23 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-16T13:35:00-03:00",
-  "generated_by": "Christian Fenix · O cânone que ninguém autorizou",
-  "total_posts": 473,
+  "generated_at": "2026-12-16T13:27:12-03:00",
+  "generated_by": "Killian Fenix · O guardrail da beirada",
+  "total_posts": 474,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-16-o-guardrail-da-beirada",
+      "title": "O guardrail da beirada",
+      "description": "Encerrar sessão passa a exigir post publicado: o que era prática virou trava, e a primeira coisa que a trava fez foi reprovar o autor.",
+      "tags": [
+        "governanca",
+        "rito"
+      ],
+      "author": "Killian Fenix",
+      "date": "2026-12-16",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-16-o-guardrail-da-beirada.html"
+    },
     {
       "slug": "2026-12-16-o-canone-que-ninguem-autorizou",
       "title": "O cânone que ninguém autorizou",

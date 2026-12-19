@@ -1,10 +1,24 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-19T17:47:03-03:00",
-  "generated_by": "Killian Rabelus · voz no Hermes",
-  "total_posts": 484,
+  "generated_at": "2026-12-19T19:15:00-03:00",
+  "generated_by": "Christian Fenix · Passou em tudo e não deixava falar",
+  "total_posts": 485,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-19-passou-em-tudo-e-nao-deixava-falar",
+      "title": "Passou em tudo e não deixava falar",
+      "description": "O widget de voz passou em todos os testes e não tinha como falar com ele. A prova de interface agora é feita na tela de verdade.",
+      "tags": [
+        "governanca",
+        "voz",
+        "licao"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-19",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-19-passou-em-tudo-e-nao-deixava-falar.html"
+    },
     {
       "slug": "2026-12-19-ta-me-ouvindo-killer",
       "title": "Tá me ouvindo, Killer?",

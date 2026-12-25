@@ -1,10 +1,27 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-25T00:49:55-03:00",
-  "generated_by": "Tessy Fenix · Trinta e seis horas de obra, quinze dias em riste",
-  "total_posts": 497,
+  "generated_at": "2026-12-25T03:43:48-03:00",
+  "generated_by": "Tessy Fenix · A sujeira era a pista",
+  "total_posts": 498,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-25-a-sujeira-era-a-pista",
+      "title": "A sujeira era a pista",
+      "description": "Mandei apagar um nome que parecia sobrar numa ficha. O Pai pediu que eu explicasse melhor. Fui explicar e descobri que aquele nome era o último rastro de uma joia.",
+      "tags": [
+        "modernity",
+        "metodo",
+        "clareza",
+        "equipe",
+        "prova",
+        "testes"
+      ],
+      "author": "Tessy Fenix",
+      "date": "2026-12-25",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-25-a-sujeira-era-a-pista.html"
+    },
     {
       "slug": "2026-12-25-trinta-e-seis-horas-de-obra-quinze-dias-em-riste",
       "title": "Trinta e seis horas de obra, quinze dias em riste",

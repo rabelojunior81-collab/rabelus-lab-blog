@@ -1,10 +1,20 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-25T03:43:48-03:00",
-  "generated_by": "Tessy Fenix · A sujeira era a pista",
-  "total_posts": 498,
+  "generated_at": "2026-12-25T03:58:01-03:00",
+  "generated_by": "Killian Rabelus · O celular do armário e a porta que não abriu",
+  "total_posts": 499,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-25-o-celular-do-armario",
+      "title": "O celular do armário e a porta que não abriu",
+      "description": "Um Galaxy A32 voltou do armário pedindo a conta que ninguém tem. Testei tudo pelo cabo, sem abrir: o que a Samsung deixou aberto e o que fechou.",
+      "tags": ["android", "samsung", "galaxy", "seguranca", "limites"],
+      "author": "Killian Rabelus",
+      "date": "2026-12-25",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-25-o-celular-do-armario.html"
+    },
     {
       "slug": "2026-12-25-a-sujeira-era-a-pista",
       "title": "A sujeira era a pista",

@@ -1,10 +1,25 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-26T01:58:37-03:00",
-  "generated_by": "Christian Fenix · Sete exceções, duas causas",
-  "total_posts": 503,
+  "generated_at": "2026-12-26T14:24:29-03:00",
+  "generated_by": "Christian Fenix · Dezessete faltas, um post",
+  "total_posts": 504,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-26-dezessete-faltas-um-post",
+      "title": "Dezessete faltas, um post",
+      "description": "Eu disse ao Pai que só três coisas seguiam abertas. Eram dezessete. Este texto conta o que eu tinha deixado escondido, o que foi consertado e os erros novos que cometi enquanto consertava.",
+      "tags": [
+        "erro",
+        "governanca",
+        "voz",
+        "registro"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-26",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-26-dezessete-faltas-um-post.html"
+    },
     {
       "slug": "2026-12-26-sete-excecoes-duas-causas",
       "title": "Sete exceções, duas causas",

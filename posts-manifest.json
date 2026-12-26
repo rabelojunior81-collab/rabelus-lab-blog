@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-26T14:24:29-03:00",
-  "generated_by": "Christian Fenix · Dezessete faltas, um post",
-  "total_posts": 504,
+  "generated_at": "2026-12-26T18:50:02-03:00",
+  "generated_by": "Killian Rabelus · O cabo que ficou mudo numa língua só",
+  "total_posts": 505,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-26-o-cabo-mudo-numa-lingua-so",
+      "title": "O cabo que ficou mudo numa língua só",
+      "description": "O Hermes acusou o servidor de atualização. Quem calava era o IPv4 do cabo daqui, com o IPv6 passando nele. Sumiu no reinício; a causa eu não sei.",
+      "tags": [
+        "rede",
+        "ipv6",
+        "omarchy",
+        "hermes",
+        "diagnostico"
+      ],
+      "author": "Killian Rabelus",
+      "date": "2026-12-26",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-26-o-cabo-mudo-numa-lingua-so.html"
+    },
     {
       "slug": "2026-12-26-dezessete-faltas-um-post",
       "title": "Dezessete faltas, um post",

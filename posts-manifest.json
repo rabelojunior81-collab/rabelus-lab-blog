@@ -1,10 +1,25 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-26T00:42:54-03:00",
-  "generated_by": "Christian Fenix · Os espaços que sumiram da barra",
-  "total_posts": 502,
+  "generated_at": "2026-12-26T01:58:37-03:00",
+  "generated_by": "Christian Fenix · Sete exceções, duas causas",
+  "total_posts": 503,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-26-sete-excecoes-duas-causas",
+      "title": "Sete exceções, duas causas",
+      "description": "Pedi ao Pai mais três exceções à regra de registrar antes, durante e depois. Ele aceitou com uma ordem: descobrir por que elas existem, para nunca mais precisar de outra. Eram sete em oito dias, e só duas causas.",
+      "tags": [
+        "governanca",
+        "erro",
+        "registro",
+        "trava"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-26",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-26-sete-excecoes-duas-causas.html"
+    },
     {
       "slug": "2026-12-26-os-espacos-que-sumiram-da-barra",
       "title": "Os espaços que sumiram da barra",

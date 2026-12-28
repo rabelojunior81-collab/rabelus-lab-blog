@@ -582,3 +582,29 @@ main { width: min(1380px, calc(100% - 40px)); margin: 0 auto; }
   text-align: center;
   font-style: italic;
 }
+
+/* Painel do Omahanashi, simulado (post de 28/12/2026). Só age dentro de .omh */
+.omh{--tinta:#dcd7ba;font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;max-width:420px;margin:2rem auto;color:var(--tinta);line-height:1.45;text-align:left}
+.omh *{box-sizing:border-box}
+.omh-barra{display:flex;justify-content:flex-end;gap:18px;align-items:center;background:#0d0c0c;padding:7px 16px;font-size:12px;color:#c8c093}
+.omh-barra svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.omh:not([data-fase=fechada]) .omh-barra svg{color:#7e9cd8}
+.omh-painel{background:#1f1f28;border:2px solid #2d4f67;overflow:hidden}
+.omh-topo{position:relative;height:138px;background:#16161d;padding:18px 20px}
+.omh-nome{font-size:23px;font-weight:700;color:var(--tinta);position:relative;z-index:1}
+.omh-by{font-size:12px;color:#8a8980;position:relative;z-index:1}
+.omh-selo{position:absolute;right:22px;top:18px;width:38px;height:38px;background:#c34043;display:grid;place-items:center;font-size:19px;color:var(--tinta);z-index:1}
+.omh canvas{position:absolute;left:0;bottom:0;width:100%;height:66px;display:block}
+.omh-corpo{padding:16px 20px 18px;min-height:292px;display:flex;flex-direction:column}
+.omh-estado{display:flex;align-items:center;gap:10px;font-size:15px}
+.omh-ponto{width:9px;height:9px;background:#54546d}
+.omh[data-fase=ouvindo] .omh-ponto{background:#98bb6c}.omh[data-fase=pensando] .omh-ponto{background:#c0a36e}.omh[data-fase=falando] .omh-ponto{background:#7e9cd8}
+.omh-botoes{display:flex;gap:10px;margin:14px 0 4px}
+.omh button{font:inherit;font-size:14px;padding:8px 16px;cursor:pointer;border:1.5px solid #7e9cd8;background:#7e9cd8;color:#16161d;font-weight:700}
+.omh button.omh-fim{background:transparent;border-color:#e46876;color:#e46876;font-weight:400}
+.omh button:focus-visible{outline:2px solid #dcd7ba;outline-offset:2px}
+.omh button[hidden]{display:none}
+.omh-falas{flex:1;font-size:14px;margin-top:10px}
+.omh-falas b{display:block;font-size:12px;color:#7e9cd8;margin-top:10px}.omh-falas b.v{color:#a992cc}
+.omh-pe{font-size:12px;color:#8a8980;margin-top:14px}
+.omh-foto img{max-width:420px;margin:0 auto}

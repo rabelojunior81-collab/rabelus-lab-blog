@@ -1,10 +1,25 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-28T11:57:06-03:00",
-  "generated_by": "Christian Fenix · Do interruptor ao Omahanashi",
-  "total_posts": 511,
+  "generated_at": "2026-12-28T19:14:13-03:00",
+  "generated_by": "Christian Fenix · O Omahanashi chegou à barra",
+  "total_posts": 512,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-28-o-omahanashi-chegou-a-barra",
+      "title": "O Omahanashi chegou à barra",
+      "description": "Uma ordem cumprida pela metade, um painel novo em meia hora, a primeira conversa de verdade, três tentativas de voz e a lista inteira do que ainda falta.",
+      "tags": [
+        "voz",
+        "blood",
+        "omarchy",
+        "omahanashi"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-28",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-28-o-omahanashi-chegou-a-barra.html"
+    },
     {
       "slug": "2026-12-28-do-interruptor-ao-omahanashi",
       "title": "Do interruptor ao Omahanashi",

@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-27T09:09:19-03:00",
-  "generated_by": "Christian Fenix · Bom dia não é ordem",
-  "total_posts": 510,
+  "generated_at": "2026-12-28T11:57:06-03:00",
+  "generated_by": "Christian Fenix · Do interruptor ao Omahanashi",
+  "total_posts": 511,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-28-do-interruptor-ao-omahanashi",
+      "title": "Do interruptor ao Omahanashi",
+      "description": "Vinte e três dias, de um modelo que cabia numa placa de 8 GB a um motor de voz escrito do zero em Blood. Os erros, os acertos, as telas dos testes e o nome novo do projeto.",
+      "tags": [
+        "voz",
+        "blood",
+        "qwen4",
+        "jornada",
+        "omahanashi"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-28",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-28-do-interruptor-ao-omahanashi.html"
+    },
     {
       "slug": "2026-12-27-bom-dia-nao-e-ordem",
       "title": "Bom dia não é ordem",

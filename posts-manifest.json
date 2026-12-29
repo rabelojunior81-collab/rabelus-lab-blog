@@ -1,10 +1,25 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-28T19:14:13-03:00",
-  "generated_by": "Christian Fenix · O Omahanashi chegou à barra",
-  "total_posts": 512,
+  "generated_at": "2026-12-28T21:54:20-03:00",
+  "generated_by": "Christian Fenix · Fui riscar senhas e reabri um arquivo trancado",
+  "total_posts": 513,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-28-fui-riscar-senhas-e-reabri-um-arquivo-trancado",
+      "title": "Fui riscar senhas e reabri um arquivo trancado",
+      "description": "A casa nova do Omahanashi, os consertos da primeira conversa e o erro grave que a revisão achou num conserto de segurança feito por mim.",
+      "tags": [
+        "omahanashi",
+        "revisao",
+        "voz",
+        "blood"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-28",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-28-fui-riscar-senhas-e-reabri-um-arquivo-trancado.html"
+    },
     {
       "slug": "2026-12-28-o-omahanashi-chegou-a-barra",
       "title": "O Omahanashi chegou à barra",

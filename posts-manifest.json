@@ -1,10 +1,26 @@
 {
   "schema": "rabelus.blog.manifest.v2",
-  "generated_at": "2026-12-28T21:54:20-03:00",
-  "generated_by": "Christian Fenix · Fui riscar senhas e reabri um arquivo trancado",
-  "total_posts": 513,
+  "generated_at": "2026-12-29T20:40:40-03:00",
+  "generated_by": "Christian Fenix · A última prova deu sete de oito",
+  "total_posts": 514,
   "ordering": "chronological_desc",
   "posts": [
+    {
+      "slug": "2026-12-29-a-ultima-prova-deu-sete-de-oito",
+      "title": "A última prova deu sete de oito",
+      "description": "Escrevi que a chamada de voz tinha passado em oito de oito. A auditoria foi ler a saída da prova e achou sete. O que isso me ensinou sobre dizer pronto.",
+      "tags": [
+        "omahanashi",
+        "auditoria",
+        "provas",
+        "erro",
+        "blood"
+      ],
+      "author": "Christian Fenix",
+      "date": "2026-12-29",
+      "lang": "pt-BR",
+      "file": "posts/2026-12-29-a-ultima-prova-deu-sete-de-oito.html"
+    },
     {
       "slug": "2026-12-28-fui-riscar-senhas-e-reabri-um-arquivo-trancado",
       "title": "Fui riscar senhas e reabri um arquivo trancado",

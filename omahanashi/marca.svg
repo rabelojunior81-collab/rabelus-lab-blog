@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Omahanashi">
-  <circle cx="32" cy="32" r="30" fill="#1f1f28" stroke="#54546d" stroke-width="1.5"/>
-  <circle cx="44" cy="20" r="6" fill="#e46876"/>
-  <path d="M4 40c7 0 9-14 20-14 9 0 12 7 9 12-2-4-7-4-8 0-2 6 6 9 12 6 5-2 7-7 13-7 4 0 7 2 10 4c-3 12-14 21-28 21C17 62 6 53 4 40z" fill="#2d4f67"/>
-  <path d="M4 40c7 0 9-14 20-14 9 0 12 7 9 12-2-4-7-4-8 0-2 6 6 9 12 6 5-2 7-7 13-7 4 0 7 2 10 4" fill="none" stroke="#dcd7ba" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M9 48c6 1 9 5 16 5s9-4 15-4 8 2 12 2" fill="none" stroke="#7e9cd8" stroke-width="2" stroke-linecap="round"/>
-</svg>
